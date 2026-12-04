@@ -17,7 +17,7 @@ I’m a marine biologist at [SPA/RAC](https://www.spa-rac.org/) (UNEP/MAP). I bu
 
 ## Public repositories / Dépôts publics
 
-- [MBP 2026](https://github.com/toufa123/mbp2026) · GeoNode-based portal for marine biodiversity maps and spatial datasets.
-- [MAMIAS 2017](https://github.com/toufa123/MAMIAS_2017) · Earlier Symfony implementation of the Mediterranean Marine Invasive Alien Species database.
+- [MBP 2026](https://github.com/toufa-aodev/mbp2026) · GeoNode-based portal for marine biodiversity maps and spatial datasets.
+- [MAMIAS 2017](https://github.com/toufa-aodev/MAMIAS_2017) · Earlier Symfony implementation of the Mediterranean Marine Invasive Alien Species database.
 
 **Tools / Outils :** GeoNode · PostgreSQL/PostGIS · PHP · Docker
