@@ -1,15 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
-<title>Mediterranean Biodiversity — From Species to Marine and Coastal Protected Areas</title>
+<title>Mediterranean Biodiversity — From Species to Marine and Coastal Protected Areas and SPAMI</title>
 <defs><clipPath id="frame"><rect width="1200" height="400" rx="24"/></clipPath></defs>
 <g clip-path="url(#frame)">
 <rect width="1200" height="400" fill="#082b40"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#fff">
 <text x="52" y="59" font-weight="700" font-size="27">Atef OUERGHI devs</text>
 <text x="52" y="90" fill="#a6cedd" font-size="20">Web platforms for Mediterranean biodiversity</text>
-<text x="1148" y="59" text-anchor="end" fill="#91dce9" font-size="24" font-weight="700">MAMIAS  ·  MedAnnexes  ·  SPAMI</text>
 <text x="50" y="177" font-size="65" font-weight="700">Mediterranean Biodiversity</text>
-<text x="51" y="247" font-size="44" font-weight="700" textLength="1085" lengthAdjust="spacingAndGlyphs">From Species to Marine and Coastal Protected Areas</text>
-<text x="52" y="297" fill="#badbe6" font-size="25">Biodiversité méditerranéenne, des espèces aux aires marines et côtières protégées</text>
+<text x="51" y="247" font-size="36" font-weight="700" textLength="1085" lengthAdjust="spacingAndGlyphs">From Species to Marine and Coastal Protected Areas and SPAMI</text>
+<text x="52" y="297" fill="#badbe6" font-size="25">Biodiversité méditerranéenne, des espèces aux aires marines et côtières protégées et aux ASPIM</text>
 </g>
 <path fill="#0a4966" d="M0 322C277 286 428 355 733 323Q974 292 1200 318V400H0Z"/>
 <path fill="#056988" d="M0 344C240 320 348 370 673 352Q940 340 1200 342V400H0Z"/>
