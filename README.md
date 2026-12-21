@@ -1,6 +1,6 @@
 [![Atef OUERGHI · Mediterranean biodiversity](aodev-header.svg)](https://aodev.net/)
 
-# From Species to Marine and Coastal Protected Areas
+# From Species to Marine and Coastal Protected Areas and SPAMI
 
 **Where has a species been recorded? Is it protected? Which sites matter for its conservation?**
 
