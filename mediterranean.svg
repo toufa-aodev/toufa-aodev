@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286">
+<title>Atef OUERGHI • Mediterranean biodiversity</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#69cdc9"/><stop offset="1" stop-color="#ffdfaa"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#0bb8b7"/><stop offset="1" stop-color="#013658"/></linearGradient>
+<linearGradient id="deep"><stop stop-color="#052337"/><stop offset=".4" stop-color="#052c42"/><stop offset=".7" stop-color="#052c42" stop-opacity="0"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H1200V141H0Z"/>
+<circle cx="918" cy="99" r="60" fill="#fff3be"/>
+<path fill="#73aaa8" d="M570 131L728 79L765 88L788 87L847 117L894 131L1045 130L1200 40V144H570Z"/>
+<path fill="#246979" d="M530 135L687 98L747 106L757 124L810 134L968 135L1034 105L1052 107L1101 69L1200 44V145H530Z"/>
+<path fill="#073e52" d="M1005 140L1049 118L1072 121L1079 99L1112 83L1124 59L1168 52L1200 28V145Z"/>
+<path fill="url(#sea)" d="M0 137H1200V286H0Z"/>
+<path stroke="#ffecbc" stroke-width="3" stroke-linecap="round" d="M848 138h137m-112 7h71m-36 7h55m-84 5h42m-18 8h30m-26 10h11"/>
+<path stroke="#103e52" stroke-width="3" fill="none" d="M785 55q10 -2 17 6q4 -10 16 -12m12 27q7 -2 12 4q3 -7 11 -9"/>
+<g fill="none" stroke="#67efdc" opacity=".34"><path transform="translate(0 0)" d="M514 175Q710 125 780 204T1014 223T1230 175"/>
+<path transform="translate(9 6)" d="M514 175Q710 125 780 204T1014 223T1230 175"/>
+<path transform="translate(18 12)" d="M514 175Q710 125 780 204T1014 223T1230 175"/>
+<path transform="translate(27 18)" d="M514 175Q710 125 780 204T1014 223T1230 175"/>
+<path transform="translate(36 24)" d="M514 175Q710 125 780 204T1014 223T1230 175"/>
+<path transform="translate(45 30)" d="M514 175Q710 125 780 204T1014 223T1230 175"/>
+<path transform="translate(54 36)" d="M514 175Q710 125 780 204T1014 223T1230 175"/>
+<path transform="translate(63 42)" d="M514 175Q710 125 780 204T1014 223T1230 175"/>
+<path transform="translate(72 48)" d="M514 175Q710 125 780 204T1014 223T1230 175"/>
+<path transform="translate(81 54)" d="M514 175Q710 125 780 204T1014 223T1230 175"/></g>
+<path fill="#032b42" d="M899 286Q946 267 986 269L1030 252L1060 256L1100 224L1144 216L1173 198L1200 201V286Z"/>
+<g fill="#a6f3df"><path transform="translate(830 189) scale(1)" d="M0 0Q18 -14 38 0L50 -8L47 0L50 8L38 2Q18 15 0 0Z"/><path transform="translate(775 208) scale(0.7)" d="M0 0Q18 -14 38 0L50 -8L47 0L50 8L38 2Q18 15 0 0Z"/><path transform="translate(889 218) scale(0.8)" d="M0 0Q18 -14 38 0L50 -8L47 0L50 8L38 2Q18 15 0 0Z"/><path transform="translate(827 238) scale(0.55)" d="M0 0Q18 -14 38 0L50 -8L47 0L50 8L38 2Q18 15 0 0Z"/><path transform="translate(945 195) scale(0.45)" d="M0 0Q18 -14 38 0L50 -8L47 0L50 8L38 2Q18 15 0 0Z"/><path transform="translate(738 177) scale(0.45)" d="M0 0Q18 -14 38 0L50 -8L47 0L50 8L38 2Q18 15 0 0Z"/></g>
+<path fill="url(#deep)" d="M0 0H1200V286H0Z"/>
+<g font-family="Arial, sans-serif"><text x="59" y="75" fill="#71e2d3" font-size="19" font-weight="bold" letter-spacing="4">MEDITERRANEAN BIODIVERSITY</text>
+<text x="55" y="159" font-size="75" font-weight="bold" fill="white">Atef OUERGHI</text>
+<text x="58" y="217" font-size="28" fill="#c7e7ec">Marine biology   ·   GIS   ·   Web development</text></g></svg>
