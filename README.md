@@ -46,14 +46,14 @@ Je développe des outils pour explorer les observations d’espèces exotiques e
 ## 🛠️ Tools I use
 
 <p align="center">
-  <img alt="GeoNode" src="https://img.shields.io/badge/GeoNode-076D77?style=for-the-badge">
-  <img alt="PostGIS" src="https://img.shields.io/badge/PostGIS-15576C?style=for-the-badge">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
-  <img alt="IA" src="https://img.shields.io/badge/IA-006B72?style=for-the-badge">
+  <img width="105" alt="GeoNode" src="https://img.shields.io/badge/%E2%97%89%20GeoNode-0B3045?style=flat">
+  <img width="91" alt="PostGIS" src="https://img.shields.io/badge/%E2%97%87%20PostGIS-0B3045?style=flat">
+  <img width="127" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0B3045?style=flat&amp;logo=postgresql&amp;logoColor=8FC9FF&amp;logoSize=auto">
+  <img width="83" alt="AI / IA" src="https://img.shields.io/badge/%E2%9C%A6%20AI%20%2F%20IA-0B3045?style=flat">
   <br>
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-535B91?style=for-the-badge&amp;logo=php&amp;logoColor=white">
-  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-CC3227?style=for-the-badge&amp;logo=laravel&amp;logoColor=white">
-  <img alt="FilamentPHP" src="https://img.shields.io/badge/FilamentPHP-A45A04?style=for-the-badge&amp;logo=filament&amp;logoColor=white">
-  <img alt="Symfony" src="https://img.shields.io/badge/Symfony-172A39?style=for-the-badge&amp;logo=symfony&amp;logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-1269AB?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+  <img width="87" alt="PHP" src="https://img.shields.io/badge/PHP-0B3045?style=flat&amp;logo=php&amp;logoColor=B9BEFF&amp;logoSize=auto">
+  <img width="97" alt="Laravel" src="https://img.shields.io/badge/Laravel-0B3045?style=flat&amp;logo=laravel&amp;logoColor=FF7168&amp;logoSize=auto">
+  <img width="111" alt="FilamentPHP" src="https://img.shields.io/badge/FilamentPHP-0B3045?style=flat">
+  <img width="108" alt="Symfony" src="https://img.shields.io/badge/Symfony-0B3045?style=flat&amp;logo=symfony&amp;logoColor=FFFFFF&amp;logoSize=auto">
+  <img width="108" alt="Docker" src="https://img.shields.io/badge/Docker-0B3045?style=flat&amp;logo=docker&amp;logoColor=5BC3FF&amp;logoSize=auto">
 </p>
