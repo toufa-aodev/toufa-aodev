@@ -46,14 +46,14 @@ Je développe des outils pour explorer les observations d’espèces exotiques e
 ## 🛠️ Tools I use
 
 <p align="center">
-  <img width="105" alt="GeoNode" src="https://img.shields.io/badge/%E2%97%89%20GeoNode-0B3045?style=flat">
-  <img width="91" alt="PostGIS" src="https://img.shields.io/badge/%E2%97%87%20PostGIS-0B3045?style=flat">
-  <img width="127" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0B3045?style=flat&amp;logo=postgresql&amp;logoColor=8FC9FF&amp;logoSize=auto">
-  <img width="83" alt="AI / IA" src="https://img.shields.io/badge/%E2%9C%A6%20AI%20%2F%20IA-0B3045?style=flat">
+  <img alt="GeoNode" src="https://flat.badgen.net/badge/tool/GeoNode/076D77?label=&amp;scale=1.5">
+  <img alt="PostGIS" src="https://flat.badgen.net/badge/tool/PostGIS/08647A?label=&amp;scale=1.5">
+  <img alt="PostgreSQL" src="https://flat.badgen.net/badge/tool/PostgreSQL/195779?label=&amp;scale=1.5">
+  <img alt="AI / IA" src="https://flat.badgen.net/badge/tool/AI%20%2F%20IA/16455D?label=&amp;scale=1.5">
   <br>
-  <img width="87" alt="PHP" src="https://img.shields.io/badge/PHP-0B3045?style=flat&amp;logo=php&amp;logoColor=B9BEFF&amp;logoSize=auto">
-  <img width="97" alt="Laravel" src="https://img.shields.io/badge/Laravel-0B3045?style=flat&amp;logo=laravel&amp;logoColor=FF7168&amp;logoSize=auto">
-  <img width="111" alt="FilamentPHP" src="https://img.shields.io/badge/FilamentPHP-0B3045?style=flat">
-  <img width="108" alt="Symfony" src="https://img.shields.io/badge/Symfony-0B3045?style=flat&amp;logo=symfony&amp;logoColor=FFFFFF&amp;logoSize=auto">
-  <img width="108" alt="Docker" src="https://img.shields.io/badge/Docker-0B3045?style=flat&amp;logo=docker&amp;logoColor=5BC3FF&amp;logoSize=auto">
+  <img alt="PHP" src="https://flat.badgen.net/badge/tool/PHP/394876?label=&amp;scale=1.5">
+  <img alt="Laravel" src="https://flat.badgen.net/badge/tool/Laravel/AB3837?label=&amp;scale=1.5">
+  <img alt="FilamentPHP" src="https://flat.badgen.net/badge/tool/FilamentPHP/995208?label=&amp;scale=1.5">
+  <img alt="Symfony" src="https://flat.badgen.net/badge/tool/Symfony/122D42?label=&amp;scale=1.5">
+  <img alt="Docker" src="https://flat.badgen.net/badge/tool/Docker/126799?label=&amp;scale=1.5">
 </p>
