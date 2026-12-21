@@ -8,9 +8,9 @@ I’m **Atef OUERGHI**, a marine biologist and Senior Marine & Coastal Biodivers
 
 Here on GitHub, I build databases and maps that help people answer those questions.
 
-[Explore my platforms](https://aodev.net/) · [Connect on LinkedIn](https://www.linkedin.com/in/atef-ouerghi/) · [Browse my repositories](https://github.com/toufa-aodev?tab=repositories)
+[Explore my platforms](https://aodev.net/) · [Connect on LinkedIn](https://www.linkedin.com/in/atef-ouerghi/)
 
-## Species records and protection
+## 📌 MAMIAS & MedAnnexes
 
 <div>
   <a href="https://app.mamias.org/"><img src="mamias.png" width="48%" alt="MAMIAS — Marine alien and invasive species / Espèces exotiques marines"></a>
@@ -30,17 +30,10 @@ Here on GitHub, I build databases and maps that help people answer those questio
 - **[SPAMI](https://spami.aodev.net/)** — Explore the network of Specially Protected Areas of Mediterranean Importance.
 - **[MBP 2026](https://mbp.aodev.net/)** — A GeoNode portal for marine biodiversity maps and spatial datasets, currently in development.
 
-### Inside the code
-
-[MBP 2026](https://github.com/toufa-aodev/mbp2026) · GeoNode mapping portal  
-[MAMIAS 2017](https://github.com/toufa-aodev/MAMIAS_2017) · Earlier Symfony version of the species database
-
-`GeoNode` `PostgreSQL` `PostGIS` `PHP` `Symfony` `Docker`
-
 ---
 
 ## Des espèces aux aires marines et côtières protégées
 
 Biologiste marin et expert senior en biodiversité marine et côtière au **SPA/RAC (PNUE/PAM)**, j’accompagne depuis 28 ans les pays méditerranéens dans la création d’aires protégées, l’élaboration de plans d’action pour les espèces et la mise en place de programmes de suivi.
 
-Je développe des outils pour explorer les observations d’espèces exotiques et envahissantes avec **[MAMIAS](https://app.mamias.org/)**, suivre les décisions relatives aux annexes II et III du Protocole ASP/DB avec **[MedAnnexes](https://medannexes.aodev.net/)** et découvrir les **[aires spécialement protégées d’importance méditerranéenne](https://spami.aodev.net/)** (ASPIM). Je travaille aussi sur **[MBP 2026](https://github.com/toufa-aodev/mbp2026)**, un portail de cartes et de données géographiques sur la biodiversité marine.
+Je développe des outils pour explorer les observations d’espèces exotiques et envahissantes avec **[MAMIAS](https://app.mamias.org/)**, suivre les décisions relatives aux annexes II et III du Protocole ASP/DB avec **[MedAnnexes](https://medannexes.aodev.net/)** et découvrir les **[aires spécialement protégées d’importance méditerranéenne](https://spami.aodev.net/)** (ASPIM). Je travaille aussi sur **[MBP 2026](https://mbp.aodev.net/)**, un portail de cartes et de données géographiques sur la biodiversité marine.
