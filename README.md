@@ -1,4 +1,4 @@
-[![Atef OUERGHI · Mediterranean biodiversity](aodev-header.svg)](https://aodev.net/)
+[![Atef OUERGHI · Mediterranean biodiversity](aodev-header.svg?v=2)](https://aodev.net/)
 
 # From Species to Marine and Coastal Protected Areas and SPAMI
 
