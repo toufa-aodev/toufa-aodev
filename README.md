@@ -49,7 +49,11 @@ Je développe des outils pour explorer les observations d’espèces exotiques e
   <img alt="GeoNode" src="https://img.shields.io/badge/GeoNode-076D77?style=for-the-badge">
   <img alt="PostGIS" src="https://img.shields.io/badge/PostGIS-15576C?style=for-the-badge">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
+  <img alt="IA" src="https://img.shields.io/badge/IA-006B72?style=for-the-badge">
+  <br>
   <img alt="PHP" src="https://img.shields.io/badge/PHP-535B91?style=for-the-badge&amp;logo=php&amp;logoColor=white">
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-CC3227?style=for-the-badge&amp;logo=laravel&amp;logoColor=white">
+  <img alt="FilamentPHP" src="https://img.shields.io/badge/FilamentPHP-A45A04?style=for-the-badge&amp;logo=filament&amp;logoColor=white">
   <img alt="Symfony" src="https://img.shields.io/badge/Symfony-172A39?style=for-the-badge&amp;logo=symfony&amp;logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-1269AB?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
 </p>
